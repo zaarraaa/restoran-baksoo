@@ -1,0 +1,74 @@
+{
+    "menu" : [
+        {
+            "kategori": "bakso",
+            "nama": "bakso halus",
+            "deskripsi": "bakso kecil, bakso besar, bihun, mie kuning, bawang goreng, sledri, sawi",
+            "harga": 12.000,
+            "gambar":"bakso halus.jpeg"
+        },
+        {
+            "kategori":"bakso",
+            "nama":"bakso tetelan",
+            "deskripsi":"pangsit, bakso kecil urat, bakso besar urat, tetelan, bihun, bawang goreng, sledri, sawi",
+            "harga":22.000,
+            "gambar":"bakso tetelan.jpeg"
+        },
+        {
+            "kategori":"bakso",
+            "nama":"bakso urat",
+            "deskripsi":"pangsit, bakso kecil urat, bakso besar urat, bihun, mie kuning, bawang goreng, sledri, sawi",
+            "harga":18.000,
+            "gambar":"bakso urat.jpeg"
+        },
+        {
+            "kategori":"bakso",
+            "nama":"bakso tulang",
+            "deskripsi":"pangsit, bakso tulang besar, bakso kecil urat, bihun, mie kuning, bawang goreng, sledri, sawi",
+            "harga":23.000,
+            "gambar":"bakso tulang.jpeg"
+        },
+        {
+            "kategori":"bakso",
+            "nama":"bakso kasar",
+            "deskripsi":"pangsit, bakso kasar besar, bakso besar urat, bihun, mie kuning, bawang goreng, sledri, sawi",
+            "harga":20.000,
+            "gambar":"bakso kasar.jpeg"
+        },
+        {
+            "kategori":"bakso",
+            "nama":"bakso tetelan2",
+            "deskripsi":"pangsit, bakso kecil urat, bakso besar urat, tetelan, bihun, mie kuning, bawang goreng, sledri, sawi",
+            "harga":18.000,
+            "gambar":"bakso tetelan2.jpeg"
+        },
+        {
+            "kategori":"bakso",
+            "nama":"bakso tahu",
+            "deskripsi":"pangsit, bakso kecil urat, bakso besar urat, tahu, bihun, mie kuning, bawang goreng, sledri, sawi",
+            "harga":15.000,
+            "gambar":"bakso tahu.jpeg"
+        },
+        {
+            "kategori":"bakso",
+            "nama":"bakso mercon beranak",
+            "deskripsi":" bakso kerucut besar berisi bakso kecil urat, bawang goreng,",
+            "harga":25.000,
+            "gambar":"bakso bakso mercon beranak.jpeg"
+        },
+        {
+            "kategori":"bakso",
+            "nama":"bakso mercon isi telur",
+            "deskripsi":"pangsit, bakso besar isi telur ayam, bakso kecil urat, bakso besar urat, bihun, mie kuning, bawang goreng, sledri, sawi",
+            "harga":22.000,
+            "gambar":"bakso mercon isi telur.jpeg"
+        },
+        {
+            "kategori":"bakso",
+            "nama":"bakso mercon isi moza",
+            "deskripsi":"pangsit, bakso kecil urat, bakso besar isi moza, tahu, bihun, mie kuning, bawang goreng, sledri, sawi",
+            "harga":19.000,
+            "gambar":"bakso urat.jpeg"
+        }
+    ]
+}
